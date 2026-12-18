@@ -53,6 +53,8 @@ Prompts are templates, not an official defense bank. The tool does not grade ans
 
 ## Tests
 
+Regression tests also check topic limits, Unicode deduplication, question timing, and CLI and API input validation.
+
 ```bash
 npm test
 npm run test:coverage

@@ -8,7 +8,7 @@ const order=Object.keys(modes)
 export function coach(input){
  const topics=arr(input.topics,'topics',40).map(t=>str(t,'topic',100))
  const mode=input.mode===undefined?'mixed':input.mode
- if(mode!=='mixed'&&!Object.hasOwn(modes,mode))throw new InputError('Practice mode must be mixed, foundation, demo, or challenge.')
+ if(typeof mode!=='string'||(mode!=='mixed'&&!Object.hasOwn(modes,mode)))throw new InputError('Practice mode must be mixed, foundation, demo, or challenge.')
  const count=input.questionsPerTopic===undefined?1:input.questionsPerTopic
  if(!Number.isInteger(count)||count<1||count>3)throw new InputError('Questions per topic must be an integer between 1 and 3.')
  const seen=new Set()
@@ -22,7 +22,7 @@ export function coach(input){
  const findings=unique.flatMap((t,i)=>Array.from({length:count},(_,j)=>{
   const kind=order[((selected===null?i:selected)+j)%order.length]
   const f=modes[kind]
-  return {title:t,detail:f.prompt(t),status:'question',kind,modeLabel:f.label,seconds:f.seconds,checklist:f.criteria}
+  return {title:t,detail:f.prompt(t),status:'question',kind,modeLabel:f.label,seconds:f.seconds,checklist:[...f.criteria]}
  }))
  const seconds=findings.reduce((sum,f)=>sum+f.seconds,0)
  return {...summary('Practice defense',{Questions:findings.length,Topics:unique.length,'Practice time':Math.floor(seconds/60)+'m '+(seconds%60)+'s'},findings,'Answer without notes first, then verify with your course materials. The checklist is for self-review, not grading or official answers.'),session:{mode,questionsPerTopic:count,seconds}}
