@@ -5,6 +5,8 @@
       "OSPF neighbor adjacency",
       "IPv6 router advertisements",
       "CI smoke tests"
-    ]
+    ],
+    "mode": "mixed",
+    "questionsPerTopic": 2
   }
 }

@@ -1,29 +1,120 @@
 {
   "headline": "Practice defense",
   "metrics": {
-    "Questions": 4
+    "Questions": 8,
+    "Topics": 4,
+    "Practice time": "11m 30s"
   },
   "findings": [
     {
       "title": "VLAN trunking",
       "detail": "Explain VLAN trunking in plain language. What problem does it solve?",
-      "status": "question"
+      "status": "question",
+      "kind": "foundation",
+      "modeLabel": "Foundation",
+      "seconds": 60,
+      "checklist": [
+        "Define the idea accurately.",
+        "Give one concrete example.",
+        "Explain why it matters."
+      ]
+    },
+    {
+      "title": "VLAN trunking",
+      "detail": "Describe how you would verify VLAN trunking in a practical demo. What result would you expect?",
+      "status": "question",
+      "kind": "demo",
+      "modeLabel": "Demo",
+      "seconds": 90,
+      "checklist": [
+        "State the starting conditions.",
+        "Show an observable check.",
+        "Name the expected result."
+      ]
     },
     {
       "title": "OSPF neighbor adjacency",
       "detail": "Describe how you would verify OSPF neighbor adjacency in a practical demo. What result would you expect?",
-      "status": "question"
+      "status": "question",
+      "kind": "demo",
+      "modeLabel": "Demo",
+      "seconds": 90,
+      "checklist": [
+        "State the starting conditions.",
+        "Show an observable check.",
+        "Name the expected result."
+      ]
+    },
+    {
+      "title": "OSPF neighbor adjacency",
+      "detail": "What failure would you check first when OSPF neighbor adjacency is not working, and why?",
+      "status": "question",
+      "kind": "challenge",
+      "modeLabel": "Challenge",
+      "seconds": 120,
+      "checklist": [
+        "Name a plausible failure.",
+        "Justify why it comes first.",
+        "Explain how you would confirm or rule it out."
+      ]
     },
     {
       "title": "IPv6 router advertisements",
       "detail": "What failure would you check first when IPv6 router advertisements is not working, and why?",
-      "status": "question"
+      "status": "question",
+      "kind": "challenge",
+      "modeLabel": "Challenge",
+      "seconds": 120,
+      "checklist": [
+        "Name a plausible failure.",
+        "Justify why it comes first.",
+        "Explain how you would confirm or rule it out."
+      ]
+    },
+    {
+      "title": "IPv6 router advertisements",
+      "detail": "Explain IPv6 router advertisements in plain language. What problem does it solve?",
+      "status": "question",
+      "kind": "foundation",
+      "modeLabel": "Foundation",
+      "seconds": 60,
+      "checklist": [
+        "Define the idea accurately.",
+        "Give one concrete example.",
+        "Explain why it matters."
+      ]
     },
     {
       "title": "CI smoke tests",
       "detail": "Explain CI smoke tests in plain language. What problem does it solve?",
-      "status": "question"
+      "status": "question",
+      "kind": "foundation",
+      "modeLabel": "Foundation",
+      "seconds": 60,
+      "checklist": [
+        "Define the idea accurately.",
+        "Give one concrete example.",
+        "Explain why it matters."
+      ]
+    },
+    {
+      "title": "CI smoke tests",
+      "detail": "Describe how you would verify CI smoke tests in a practical demo. What result would you expect?",
+      "status": "question",
+      "kind": "demo",
+      "modeLabel": "Demo",
+      "seconds": 90,
+      "checklist": [
+        "State the starting conditions.",
+        "Show an observable check.",
+        "Name the expected result."
+      ]
     }
   ],
-  "note": "Answer without notes first. Then verify with your course materials; these are practice prompts, not official exam questions."
+  "note": "Answer without notes first, then verify with your course materials. The checklist is for self-review, not grading or official answers.",
+  "session": {
+    "mode": "mixed",
+    "questionsPerTopic": 2,
+    "seconds": 690
+  }
 }
