@@ -1,0 +1,8 @@
+{
+  "topics": [
+    "VLAN trunking",
+    "OSPF neighbor adjacency",
+    "IPv6 router advertisements",
+    "CI smoke tests"
+  ]
+}

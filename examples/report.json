@@ -1,0 +1,29 @@
+{
+  "headline": "Practice defense",
+  "metrics": {
+    "Questions": 4
+  },
+  "findings": [
+    {
+      "title": "VLAN trunking",
+      "detail": "Explain VLAN trunking in plain language. What problem does it solve?",
+      "status": "question"
+    },
+    {
+      "title": "OSPF neighbor adjacency",
+      "detail": "Describe how you would verify OSPF neighbor adjacency in a practical demo. What result would you expect?",
+      "status": "question"
+    },
+    {
+      "title": "IPv6 router advertisements",
+      "detail": "What failure would you check first when IPv6 router advertisements is not working, and why?",
+      "status": "question"
+    },
+    {
+      "title": "CI smoke tests",
+      "detail": "Explain CI smoke tests in plain language. What problem does it solve?",
+      "status": "question"
+    }
+  ],
+  "note": "Answer without notes first. Then verify with your course materials; these are practice prompts, not official exam questions."
+}
